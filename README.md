@@ -5,7 +5,7 @@
 ## 安装
 
 ```bash
-dsh plugin --profile desktop add github:BEAVER-awa/dsh-model-source-picker
+dsh plugin --profile desktop add github:BEAVER-fishcake/dsh-model-source-picker
 ```
 
 装完如果界面没变化，在插件管理器里把这个 bundle 关掉再打开一次（或重启应用）——比反复刷新页面可靠，原因见下面的「诊断」。
@@ -67,7 +67,7 @@ A provider-first model picker for DeepSeek Harness. The control on the composer 
 
 It claims the `conversation.input.model` seat at `priority: -20` (over the stock picker at `0` and `dsh-codex-subscription`'s at `-10`) and reads the same catalog as `/model` through `ctx.get('modelDirectories').directoryFor(sessionId)`, so nothing can disagree about what is selectable. A thrown render abdicates the seat, and a failed registration logs `[model-source-picker] ...` and lets the composer fall back to the stock picker instead of breaking the UI.
 
-Install with `dsh plugin add github:BEAVER-awa/dsh-model-source-picker`. If nothing changes after installing, toggle the bundle off and on again in the plugin manager (or restart) — that is what re-seeds the client module graph.
+Install with `dsh plugin add github:BEAVER-fishcake/dsh-model-source-picker`. If nothing changes after installing, toggle the bundle off and on again in the plugin manager (or restart) — that is what re-seeds the client module graph.
 
 ## License
 

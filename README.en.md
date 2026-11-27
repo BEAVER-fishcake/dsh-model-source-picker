@@ -7,7 +7,7 @@ A provider-first model picker for DeepSeek Harness. It turns the model selector 
 ## Install
 
 ```bash
-dsh plugin --profile desktop add github:BEAVER-awa/dsh-model-source-picker
+dsh plugin --profile desktop add github:BEAVER-fishcake/dsh-model-source-picker
 ```
 
 If nothing changes after installing, toggle the bundle off and on again in the plugin manager (or restart the app) — that is more reliable than refreshing the page repeatedly; see "Diagnosis" below for why.

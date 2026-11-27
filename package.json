@@ -39,8 +39,8 @@
     }
   },
   "license": "MIT",
-  "repository": "github:BEAVER-awa/dsh-model-source-picker",
-  "homepage": "https://github.com/BEAVER-awa/dsh-model-source-picker#readme",
-  "bugs": "https://github.com/BEAVER-awa/dsh-model-source-picker/issues",
+  "repository": "github:BEAVER-fishcake/dsh-model-source-picker",
+  "homepage": "https://github.com/BEAVER-fishcake/dsh-model-source-picker#readme",
+  "bugs": "https://github.com/BEAVER-fishcake/dsh-model-source-picker/issues",
   "author": "BEAVER"
 }
